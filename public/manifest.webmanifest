@@ -1,0 +1,16 @@
+{
+  "name": "Portfólio Alexandre Hackbardt Bolsoni",
+  "short_name": "Alexandre Bolsoni",
+  "description": "Desenvolvedor Full Stack e Mobile focado em criar soluções digitais com impacto real.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F3EE",
+  "theme_color": "#2F5363",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Portfólio Alexandre Hackbardt Bolsoni</title>
+  <desc id="desc">Imagem de compartilhamento do portfólio profissional de Alexandre Hackbardt Bolsoni.</desc>
+  <rect width="1200" height="630" fill="#F6F3EE"/>
+  <circle cx="960" cy="90" r="190" fill="#A8B5A2" opacity=".26"/>
+  <circle cx="95" cy="560" r="220" fill="#2F5363" opacity=".11"/>
+  <path d="M80 92h1040v446H80z" fill="#ffffff" stroke="#E5E0D8" stroke-width="2"/>
+  <text x="130" y="190" fill="#2F5363" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="4">PORTFÓLIO</text>
+  <text x="130" y="275" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800">Alexandre Hackbardt</text>
+  <text x="130" y="350" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800">Bolsoni</text>
+  <text x="130" y="430" fill="#6B7280" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="500">Desenvolvedor Full Stack e Mobile</text>
+  <rect x="800" y="160" width="220" height="220" rx="44" fill="#0B1118"/>
+  <text x="854" y="296" fill="#F4F1EA" font-family="Inter, Arial, sans-serif" font-size="84" font-weight="800">AB</text>
+  <rect x="800" y="414" width="220" height="8" rx="4" fill="#C9A66B"/>
+</svg>
